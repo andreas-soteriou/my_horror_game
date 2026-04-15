@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://croty35ofj48s"]
+
+[ext_resource type="Texture2D" uid="uid://jybs7pvpfyc4" path="res://assets/textures/wooden-plank-textured-background-material.jpg" id="1_wgju0"]
+
+[resource]
+albedo_color = Color(0.68931365, 0.42784575, 0.17602766, 1)
+albedo_texture = ExtResource("1_wgju0")
+uv1_scale = Vector3(1, 2, 1)

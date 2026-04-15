@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://crleux1ytokow"]
+
+[ext_resource type="Script" uid="uid://fnpokkdeo75t" path="res://scripts/base_user_interface.gd" id="1_pmtev"]
+[ext_resource type="FontFile" uid="uid://bft5lqu1nfj6x" path="res://assets/fonts/Pangolin-Regular.ttf" id="2_sxgkc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_falno"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sxgkc"]
+bg_color = Color(0, 0, 0, 0.53333336)
+expand_margin_left = 20.0
+expand_margin_top = 20.0
+expand_margin_right = 20.0
+expand_margin_bottom = 20.0
+
+[node name="base_user_interface" type="Control" unique_id=1587214621]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pmtev")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=702063046]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_falno")
+
+[node name="informative_message" type="CenterContainer" parent="." unique_id=75526867]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -250.0
+offset_top = -83.0
+offset_right = 250.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="margin" type="MarginContainer" parent="informative_message" unique_id=1739863799]
+layout_mode = 2
+theme_override_constants/margin_bottom = 68
+
+[node name="panel" type="PanelContainer" parent="informative_message/margin" unique_id=1155771957]
+custom_minimum_size = Vector2(400, 25)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_sxgkc")
+
+[node name="text" type="Label" parent="informative_message/margin/panel" unique_id=1244580927]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_sxgkc")
+theme_override_font_sizes/font_size = 25
+text = "This door seems to be jammed"

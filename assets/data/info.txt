@@ -1,0 +1,3 @@
+Book picked position on player: 0.491 -0.336 -0.712
+Book picked rotation on player: 30 -180 0
+Book picked scale on player: 1 1 1

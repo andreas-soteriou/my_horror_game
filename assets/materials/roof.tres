@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bkps2wjjagrpq"]
+
+[ext_resource type="Texture2D" uid="uid://dcc6uleuaqhyi" path="res://assets/textures/reddish-orange-brick-wall-textured-background.jpg" id="1_agh2s"]
+
+[resource]
+albedo_texture = ExtResource("1_agh2s")
+uv1_scale = Vector3(1, 10, 1)

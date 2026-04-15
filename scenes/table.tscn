@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://dxkns6xttre0n"]
+
+[ext_resource type="Material" uid="uid://biaq4bb0wpfqg" path="res://assets/materials/table.tres" id="1_02ppr"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_gu86w"]
+size = Vector3(1, 0.1, 2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_02ppr"]
+size = Vector3(1, 0.1, 2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_02ppr"]
+size = Vector3(0.1, 1, 0.1)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_02ppr"]
+points = PackedVector3Array(0.049999997, 0.47900528, 0.049999997, -0.05792563, -0.50793654, -0.05792563, -0.05792563, -0.50793654, 0.053163733, 0.053163733, -0.50793654, -0.05792563, -0.05792563, 0.50793654, -0.05792563, -0.05792563, 0.50793654, 0.053163733, 0.053163733, 0.50793654, -0.05792563, 0.049999997, -0.47900528, 0.049999997)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_eotx8"]
+points = PackedVector3Array(0.049999997, 0.47900528, 0.049999997, -0.05792563, -0.50793654, -0.05792563, -0.05792563, -0.50793654, 0.053163733, 0.053163733, -0.50793654, -0.05792563, -0.05792563, 0.50793654, -0.05792563, -0.05792563, 0.50793654, 0.053163733, 0.053163733, 0.50793654, -0.05792563, 0.049999997, -0.47900528, 0.049999997)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_x8522"]
+points = PackedVector3Array(0.049999997, 0.47900528, 0.049999997, -0.05792563, -0.50793654, -0.05792563, -0.05792563, -0.50793654, 0.053163733, 0.053163733, -0.50793654, -0.05792563, -0.05792563, 0.50793654, -0.05792563, -0.05792563, 0.50793654, 0.053163733, 0.053163733, 0.50793654, -0.05792563, 0.049999997, -0.47900528, 0.049999997)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_olh0b"]
+points = PackedVector3Array(0.049999997, 0.47900528, 0.049999997, -0.05792563, -0.50793654, -0.05792563, -0.05792563, -0.50793654, 0.053163733, 0.053163733, -0.50793654, -0.05792563, -0.05792563, 0.50793654, -0.05792563, -0.05792563, 0.50793654, 0.053163733, 0.053163733, 0.50793654, -0.05792563, 0.049999997, -0.47900528, 0.049999997)
+
+[node name="table" type="Node3D" unique_id=654501372]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1903261306]
+material_override = ExtResource("1_02ppr")
+mesh = SubResource("BoxMesh_gu86w")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D" unique_id=1922337325]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D" unique_id=1328661611]
+shape = SubResource("BoxShape3D_02ppr")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=55148035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3619634, -0.5476631, 0.83956283)
+material_override = ExtResource("1_02ppr")
+mesh = SubResource("BoxMesh_02ppr")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D2" unique_id=397101253]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D2/StaticBody3D" unique_id=1925952273]
+shape = SubResource("ConvexPolygonShape3D_02ppr")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=816720318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.362, -0.5479764, -0.84)
+material_override = ExtResource("1_02ppr")
+mesh = SubResource("BoxMesh_02ppr")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D3" unique_id=550880811]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D3/StaticBody3D" unique_id=1822531459]
+shape = SubResource("ConvexPolygonShape3D_eotx8")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="." unique_id=1216260316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.362, -0.5479764, -0.84)
+material_override = ExtResource("1_02ppr")
+mesh = SubResource("BoxMesh_02ppr")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D5" unique_id=2873721]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D5/StaticBody3D" unique_id=1113971063]
+shape = SubResource("ConvexPolygonShape3D_x8522")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="." unique_id=167496769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.362, -0.5479764, 0.84)
+material_override = ExtResource("1_02ppr")
+mesh = SubResource("BoxMesh_02ppr")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D4" unique_id=1484962324]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D4/StaticBody3D" unique_id=153138970]
+shape = SubResource("ConvexPolygonShape3D_olh0b")

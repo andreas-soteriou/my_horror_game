@@ -1,0 +1,22 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d2ihh1e1r1wbf"]
+
+[ext_resource type="Texture2D" uid="uid://cj0mdcu8t1hvd" path="res://assets/textures/imgonline-com-ua-TextureSeamless-NClo3op2CDtp.jpg" id="1_ib7cd"]
+[ext_resource type="Texture2D" uid="uid://cmmfwknn2mv67" path="res://assets/textures/mitchell-luo-sc1Eoqpr0sQ-unsplash.jpg" id="2_ib7cd"]
+[ext_resource type="Texture2D" uid="uid://cis1dndfvvtht" path="res://assets/textures/wall_grunge.jpg" id="3_iyp1n"]
+[ext_resource type="Texture2D" uid="uid://uvqmd7tr5n8f" path="res://assets/textures/grunge-style-background.jpg" id="3_sirya"]
+
+[resource]
+albedo_texture = ExtResource("1_ib7cd")
+normal_scale = 0.0
+normal_texture = ExtResource("3_sirya")
+bent_normal_enabled = true
+bent_normal_texture = ExtResource("2_ib7cd")
+backlight_enabled = true
+backlight = Color(1, 1, 1, 1)
+refraction_texture = ExtResource("3_sirya")
+detail_mask = ExtResource("3_iyp1n")
+detail_blend_mode = 3
+detail_uv_layer = 1
+detail_normal = ExtResource("3_sirya")
+uv1_scale = Vector3(15, 15, 1)
+uv1_offset = Vector3(0, -0.24, 0)

@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ci5y7aclc6sfp"]
+
+[ext_resource type="Texture2D" uid="uid://b7amsrri2744h" path="res://assets/textures/rose-gold-shiny-textured-paper-background.jpg" id="1_86som"]
+
+[resource]
+albedo_texture = ExtResource("1_86som")

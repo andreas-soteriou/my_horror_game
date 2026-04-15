@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://dfv0v5mbsitbc"]
+
+[ext_resource type="Script" uid="uid://ci7laatvfqdo" path="res://scripts/user_interaction.gd" id="1_4maf7"]
+[ext_resource type="FontFile" uid="uid://bujyn3o2qw51u" path="res://assets/fonts/RubikDistressed-Regular.ttf" id="1_6fwrb"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u4jyu"]
+bg_color = Color(0.18431373, 0.18431373, 0.18431373, 0)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(1, 1, 1, 1)
+border_blend = true
+corner_radius_top_left = 500
+corner_radius_top_right = 500
+corner_radius_bottom_right = 500
+corner_radius_bottom_left = 500
+
+[node name="user_interaction" type="Control" unique_id=1499143744]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4maf7")
+
+[node name="vbox" type="VBoxContainer" parent="." unique_id=509705298]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -21.5
+offset_top = -31.0
+offset_right = 21.5
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="panel_container" type="PanelContainer" parent="vbox" unique_id=976882642]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_u4jyu")
+
+[node name="Label" type="Label" parent="vbox/panel_container" unique_id=1390658653]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("1_6fwrb")
+theme_override_font_sizes/font_size = 35
+text = "E"
+
+[node name="text" type="Label" parent="vbox" unique_id=1604022480]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("1_6fwrb")
+theme_override_font_sizes/font_size = 20
+text = "asfdasdfasdfasdfasdfasdfasdf "

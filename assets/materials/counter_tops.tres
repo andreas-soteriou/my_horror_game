@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c5wcnw4o77rsh"]
+
+[ext_resource type="Texture2D" uid="uid://bxxq72g78mfqk" path="res://assets/textures/brownish-black-marble-textured-background.jpg" id="1_5yvsf"]
+
+[resource]
+albedo_color = Color(0.91534656, 0.4728961, 0.22511002, 1)
+albedo_texture = ExtResource("1_5yvsf")
+roughness = 0.36
+uv1_scale = Vector3(1, 2, 1)

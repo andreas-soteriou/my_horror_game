@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cy81hs3wkj5km"]
+
+[ext_resource type="Texture2D" uid="uid://uller6dyp4qp" path="res://assets/textures/red-grungy-concrete-wall-background.jpg" id="1_v4mby"]
+
+[resource]
+albedo_texture = ExtResource("1_v4mby")
+roughness = 0.08
+normal_enabled = true
+normal_texture = ExtResource("1_v4mby")

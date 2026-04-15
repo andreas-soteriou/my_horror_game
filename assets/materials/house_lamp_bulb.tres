@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://uoj7iq2a8s48"]
+
+[ext_resource type="Texture2D" uid="uid://bmxi2jrci8qt1" path="res://assets/textures/white-fabric-texture-background-2.jpg" id="1_i6cix"]
+
+[resource]
+albedo_texture = ExtResource("1_i6cix")
+emission_enabled = true
+emission = Color(0.84060705, 0.8589372, 0.43690363, 1)
+emission_energy_multiplier = 0.28
+uv1_scale = Vector3(3, 3, 2)

@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://riojwfgwco8o"]
+
+[ext_resource type="Texture2D" uid="uid://dyfn2d1gh6d6b" path="res://assets/textures/white-wooden-texture-flooring-background.jpg" id="1_pejqn"]
+
+[resource]
+albedo_texture = ExtResource("1_pejqn")
+uv1_scale = Vector3(1, 10, 1)
+use_z_clip_scale = true
+z_clip_scale = 0.5

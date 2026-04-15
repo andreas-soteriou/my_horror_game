@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://fl2u4asdmh4q"]
+
+[ext_resource type="Texture2D" uid="uid://c8vgc7qtc2tq7" path="res://assets/textures/colored-micro-weaving-fabric-surface.jpg" id="1_kdsxa"]
+
+[resource]
+albedo_color = Color(0.6346854, 0.3045568, 0.07460248, 1)
+albedo_texture = ExtResource("1_kdsxa")
+roughness = 0.19

@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b86lw4vg1ui7n"]
+
+[ext_resource type="Texture2D" uid="uid://bmxi2jrci8qt1" path="res://assets/textures/white-fabric-texture-background-2.jpg" id="1_m4pjp"]
+
+[resource]
+albedo_texture = ExtResource("1_m4pjp")
+uv1_scale = Vector3(3, 3, 2)

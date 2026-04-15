@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://rg4anl81g1rk"]
+
+[ext_resource type="Texture2D" uid="uid://ca60rd5nvg1wi" path="res://assets/textures/photorealistic-stone-wall-surface.jpg" id="1_h7v2v"]
+
+[resource]
+albedo_texture = ExtResource("1_h7v2v")
+uv1_scale = Vector3(3, 3, 1)

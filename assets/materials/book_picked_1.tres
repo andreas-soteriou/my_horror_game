@@ -1,0 +1,42 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://gn45wm4qa5v8"]
+
+[ext_resource type="Texture2D" uid="uid://skbfp4s0xt3" path="res://assets/textures/old_book2.png" id="1_foasb"]
+[ext_resource type="Texture2D" uid="uid://blruapu35exn8" path="res://assets/textures/house.png" id="2_e7sgp"]
+[ext_resource type="Texture2D" uid="uid://c6tvwh54in3lp" path="res://assets/textures/wooden-background.jpg" id="3_503hg"]
+[ext_resource type="Texture2D" uid="uid://nllyu4cakqso" path="res://assets/textures/leather-texture-background.jpg" id="4_vml27"]
+[ext_resource type="Texture2D" uid="uid://bv6v63ihlrtmt" path="res://assets/textures/blank-black-wooden-textured-design-background.jpg" id="5_2e618"]
+
+[resource]
+albedo_texture = ExtResource("1_foasb")
+normal_enabled = true
+normal_texture = ExtResource("4_vml27")
+bent_normal_enabled = true
+bent_normal_texture = ExtResource("2_e7sgp")
+rim_enabled = true
+rim = 0.2
+rim_tint = 1.0
+heightmap_deep_parallax = true
+heightmap_min_layers = 64
+heightmap_max_layers = 64
+heightmap_flip_tangent = true
+heightmap_flip_binormal = true
+subsurf_scatter_strength = 1.0
+subsurf_scatter_skin_mode = true
+subsurf_scatter_texture = ExtResource("5_2e618")
+backlight_enabled = true
+refraction_enabled = true
+detail_enabled = true
+detail_mask = ExtResource("3_503hg")
+detail_blend_mode = 2
+uv1_offset = Vector3(0.51, 0.485, 0)
+uv1_triplanar = true
+texture_filter = 1
+billboard_keep_scale = true
+grow_amount = 0.094
+use_z_clip_scale = true
+z_clip_scale = 0.5
+fov_override = 20.4
+proximity_fade_distance = 0.01
+distance_fade_min_distance = 4096.0
+distance_fade_max_distance = 3423.33
+stencil_flags = 2

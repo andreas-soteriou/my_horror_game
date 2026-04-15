@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bx244kboroust"]
+
+[ext_resource type="Texture2D" uid="uid://ciy1vahfs1s0j" path="res://assets/textures/fence_texture.jpg" id="1_1cbxk"]
+[ext_resource type="Texture2D" uid="uid://csyyoew8ig7nk" path="res://assets/textures/fence_texture_2.jpg" id="2_vnqa0"]
+[ext_resource type="Texture2D" uid="uid://cpgwuqla2j7nr" path="res://assets/textures/fence_map2.jpg" id="3_ythyw"]
+[ext_resource type="Texture2D" uid="uid://trm4dyf5ukt4" path="res://assets/textures/fence_map1.jpg" id="4_aanh6"]
+
+[resource]
+albedo_color = Color(0.6193262, 0.4120212, 0.18893048, 1)
+albedo_texture = ExtResource("1_1cbxk")
+roughness_texture = ExtResource("2_vnqa0")
+roughness_texture_channel = 3
+normal_enabled = true
+normal_texture = ExtResource("2_vnqa0")
+bent_normal_enabled = true
+bent_normal_texture = ExtResource("3_ythyw")
+rim_enabled = true
+rim = 0.14
+rim_texture = ExtResource("4_aanh6")
+detail_mask = ExtResource("3_ythyw")

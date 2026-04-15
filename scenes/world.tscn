@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://b8iiseaw8gk7s"]
+
+[ext_resource type="Script" uid="uid://dp5w27upwpnn5" path="res://scripts/world.gd" id="1_k0juu"]
+[ext_resource type="PackedScene" uid="uid://coehlcp5rferj" path="res://scenes/player.tscn" id="1_nnsk1"]
+[ext_resource type="Material" uid="uid://d2ihh1e1r1wbf" path="res://assets/materials/house_walls.tres" id="2_71j4m"]
+[ext_resource type="PackedScene" uid="uid://crleux1ytokow" path="res://scenes/base_user_interface.tscn" id="2_rwgxs"]
+[ext_resource type="Environment" uid="uid://y0i6bhgx4bvp" path="res://assets/materials/foggy_night.tres" id="3_qfnet"]
+[ext_resource type="PackedScene" uid="uid://b6nnvqu2alon2" path="res://scenes/house_main_2.tscn" id="5_71j4m"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_e5uuo"]
+size = Vector3(20, 0.5, 20)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e5uuo"]
+size = Vector3(20, 0.5, 20)
+
+[node name="world" type="Node3D" unique_id=1515645791]
+script = ExtResource("1_k0juu")
+house_porch_staircase_material = ExtResource("2_71j4m")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=567716465]
+environment = ExtResource("3_qfnet")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1048669148]
+transform = Transform3D(-0.7443116, -0.6678325, 0, 0.057044227, -0.06357683, 0.9963453, -0.66539174, 0.74159133, 0.085416965, 0, 28.517265, -17.95896)
+visible = false
+shadow_enabled = true
+
+[node name="level" type="MeshInstance3D" parent="." unique_id=666653042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5.0167646)
+mesh = SubResource("BoxMesh_e5uuo")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level" unique_id=397988550]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level/StaticBody3D" unique_id=991796471]
+shape = SubResource("BoxShape3D_e5uuo")
+
+[node name="Player" parent="." unique_id=1321503427 node_paths=PackedStringArray("base_user_interface") instance=ExtResource("1_nnsk1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2909975, 1.0999998, -1.1688623)
+base_user_interface = NodePath("../base_user_interface")
+
+[node name="base_user_interface" parent="." unique_id=1587214621 instance=ExtResource("2_rwgxs")]
+
+[node name="house_with_floor" parent="." unique_id=274954973 instance=ExtResource("5_71j4m")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 2.872, -19.682)

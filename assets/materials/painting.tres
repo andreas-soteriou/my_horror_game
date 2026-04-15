@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://kjskus63ajf3"]
+
+[ext_resource type="Texture2D" uid="uid://bmujir7mh8slr" path="res://assets/textures/lemon tree.png" id="1_lokkj"]
+
+[resource]
+albedo_texture = ExtResource("1_lokkj")
+uv1_offset = Vector3(0, 0.005, 0)

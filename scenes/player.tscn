@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://coehlcp5rferj"]
+
+[ext_resource type="Script" uid="uid://do1jwbkx8vkub" path="res://scripts/player.gd" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://disx20jkxxq7s" path="res://scripts/item_held.gd" id="2_dqkch"]
+[ext_resource type="PackedScene" uid="uid://dfv0v5mbsitbc" path="res://scenes/user_interaction.tscn" id="2_g2els"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_g2els"]
+radius = 0.325
+height = 1.7
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qhqgy"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_dqkch"]
+material = SubResource("StandardMaterial3D_qhqgy")
+radius = 0.325
+height = 1.7
+
+[sub_resource type="Animation" id="Animation_qhqgy"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.8203791, -0.58179945, -0.5245987)]
+}
+
+[sub_resource type="Animation" id="Animation_dqkch"]
+resource_name = "reveal"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.8203791, -0.58179945, -0.5245987), Vector3(0.511, -0.366, -0.712)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qlg0r"]
+_data = {
+&"RESET": SubResource("Animation_qhqgy"),
+&"reveal": SubResource("Animation_dqkch")
+}
+
+[node name="Player" type="CharacterBody3D" unique_id=1321503427]
+floor_max_angle = 1.0471976
+script = ExtResource("1_3vyb7")
+
+[node name="collider" type="CollisionShape3D" parent="." unique_id=2006306671]
+shape = SubResource("CapsuleShape3D_g2els")
+
+[node name="body" type="MeshInstance3D" parent="." unique_id=610070548]
+cast_shadow = 0
+mesh = SubResource("CapsuleMesh_dqkch")
+
+[node name="Head" type="Node3D" parent="." unique_id=2136415069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.699772, 0)
+
+[node name="camera" type="Camera3D" parent="Head" unique_id=520325308]
+keep_aspect = 0
+current = true
+fov = 90.0
+
+[node name="raycast" type="RayCast3D" parent="Head/camera" unique_id=1551209747]
+transform = Transform3D(1, 0, 0, 0, 0.8338858, -0.551937, 0, 0.551937, 0.8338858, 0, 0, 0)
+target_position = Vector3(0, -1, -1.5)
+
+[node name="item_held" type="Node3D" parent="Head/camera" unique_id=600886568]
+transform = Transform3D(-0.5, 5.8188725e-09, -6.5405494e-08, 3.7710144e-08, 0.433161, -0.249743, 5.3755766e-08, -0.249743, -0.433161, 0.8203791, -0.58179945, -0.5245987)
+script = ExtResource("2_dqkch")
+
+[node name="item_held_animation" type="AnimationPlayer" parent="Head/camera/item_held" unique_id=1626570076]
+libraries/ = SubResource("AnimationLibrary_qlg0r")
+
+[node name="Flashlight" type="SpotLight3D" parent="." unique_id=566527475]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.112552404, -0.4790156)
+visible = false
+light_color = Color(0.7764706, 0.8509804, 1, 1)
+light_energy = 1.5
+spot_range = 10.0
+spot_angle = 28.71
+
+[node name="door_interaction_timer" type="Timer" parent="." unique_id=1560726084]
+wait_time = 0.67
+
+[node name="footsteps" type="AudioStreamPlayer3D" parent="." unique_id=1883011353]
+pitch_scale = 0.7
+
+[node name="user_interaction" parent="." unique_id=1499143744 instance=ExtResource("2_g2els")]
+
+[connection signal="timeout" from="door_interaction_timer" to="." method="_on_door_interaction_timer_timeout"]

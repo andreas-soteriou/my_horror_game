@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dbxop8oinxd4g"]
+
+[ext_resource type="Texture2D" uid="uid://d0mejltogd2uf" path="res://assets/textures/photo-wood-texture-pattern.jpg" id="1_l17y8"]
+[ext_resource type="Texture2D" uid="uid://cblk4a2xaywch" path="res://assets/textures/brown_mud_03_diff_4k.jpg" id="2_eftuk"]
+[ext_resource type="Texture2D" uid="uid://uvqmd7tr5n8f" path="res://assets/textures/grunge-style-background.jpg" id="2_ofb3h"]
+
+[resource]
+albedo_color = Color(0.43955064, 0.22715914, 0.047094755, 1)
+albedo_texture = ExtResource("1_l17y8")
+normal_enabled = true
+normal_scale = 0.45
+normal_texture = ExtResource("2_ofb3h")
+bent_normal_texture = ExtResource("2_eftuk")
+uv1_scale = Vector3(2, 2, 1)

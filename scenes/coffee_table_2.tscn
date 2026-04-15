@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://d02uy7xq02b0m"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_j6yyf"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_j6yyf"]
+points = PackedVector3Array(-0.5, -0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, -0.5, -0.5, -0.5, 0.5, -0.5, 0.5, -0.5)
+
+[node name="coffee_table_2" type="MeshInstance3D" unique_id=1393939479]
+mesh = SubResource("BoxMesh_j6yyf")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1684260301]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=683568487]
+shape = SubResource("ConvexPolygonShape3D_j6yyf")

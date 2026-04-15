@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dsveglifusvb5"]
+
+[ext_resource type="Texture2D" uid="uid://c6tvwh54in3lp" path="res://assets/textures/wooden-background.jpg" id="1_pgjj8"]
+
+[resource]
+albedo_texture = ExtResource("1_pgjj8")
+uv1_scale = Vector3(1, 2, 1)

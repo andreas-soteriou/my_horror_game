@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bpeb1uermi1wu"]
+
+[ext_resource type="Texture2D" uid="uid://c66bgup474hpg" path="res://assets/textures/close-up-wool-texture-design.jpg" id="1_13wec"]
+
+[resource]
+albedo_texture = ExtResource("1_13wec")
+uv1_scale = Vector3(7, 7, 1)

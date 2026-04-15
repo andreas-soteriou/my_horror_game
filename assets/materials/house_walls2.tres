@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://yule67r81502"]
+
+[ext_resource type="Texture2D" uid="uid://btm43x6l3ays3" path="res://assets/textures/damaged-cracked-stucco-wall.jpg" id="1_lart5"]
+
+[resource]
+albedo_texture = ExtResource("1_lart5")
+uv1_scale = Vector3(1, 10, 1)

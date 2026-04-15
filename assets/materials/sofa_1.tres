@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dbmk8x28icbdv"]
+
+[ext_resource type="Texture2D" uid="uid://c8vgc7qtc2tq7" path="res://assets/textures/colored-micro-weaving-fabric-surface.jpg" id="1_eha3m"]
+
+[resource]
+albedo_texture = ExtResource("1_eha3m")

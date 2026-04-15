@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://2ls83b7lp51b"]
+
+[ext_resource type="Material" uid="uid://ctgdhnupbwnho" path="res://assets/materials/carpet.tres" id="1_ff73c"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_ml27r"]
+
+[node name="carpet" type="Node3D" unique_id=1383935609]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1226417008]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+material_override = ExtResource("1_ff73c")
+mesh = SubResource("QuadMesh_ml27r")

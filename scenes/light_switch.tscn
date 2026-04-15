@@ -1,0 +1,165 @@
+[gd_scene format=4 uid="uid://crvfbltfsj68e"]
+
+[ext_resource type="Script" uid="uid://dgllpkqwsbbuk" path="res://scripts/light_switch.gd" id="1_e7wg2"]
+[ext_resource type="Texture2D" uid="uid://cemsi2umm84ev" path="res://assets/textures/white-wall-textures.jpg" id="1_ldygq"]
+[ext_resource type="Script" uid="uid://c5s41sypral11" path="res://scripts/light_switch_collider.gd" id="3_h4oh8"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e7wg2"]
+albedo_texture = ExtResource("1_ldygq")
+uv1_scale = Vector3(3, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5ymcs"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_iwbo4"]
+_surfaces = [{
+"aabb": AABB(-0.5, -0.5, -0.5, 1, 1, 1),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_s7fax"]
+resource_name = "light_switch_Cube_001"
+_surfaces = [{
+"aabb": AABB(-0.5, -0.5, -0.5, 1, 1, 1),
+"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_5ymcs"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_iwbo4")
+
+[sub_resource type="Animation" id="Animation_jvjns"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cube_001:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.13745202, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_e7wg2"]
+resource_name = "switch_off"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cube_001:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.13788101, 0, 0), Vector3(0.13788101, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_ldygq"]
+resource_name = "switch_on"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cube_001:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.13745202, 0, 0), Vector3(-0.13788101, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_e7wg2"]
+_data = {
+&"RESET": SubResource("Animation_jvjns"),
+&"switch_off": SubResource("Animation_e7wg2"),
+&"switch_on": SubResource("Animation_ldygq")
+}
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ldygq"]
+albedo_color = Color(0.92116165, 0.8767235, 0.7933453, 1)
+albedo_texture = ExtResource("1_ldygq")
+uv1_scale = Vector3(2, 3, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3lca7"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_dfkba"]
+_surfaces = [{
+"aabb": AABB(-0.5, -0.5, -0.5, 1, 1, 1),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_o7ujf"]
+resource_name = "light_switch_Cube_002"
+_surfaces = [{
+"aabb": AABB(-0.5, -0.5, -0.5, 1, 1, 1),
+"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_3lca7"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_dfkba")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e7wg2"]
+size = Vector3(0.08, 0.09, 0.04)
+
+[node name="light_switch" type="Node3D" unique_id=1499887899]
+script = ExtResource("1_e7wg2")
+
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1028780252]
+transform = Transform3D(0.08, 0, 0, 0, 0.09, 0, 0, 0, 0.03, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_e7wg2")
+mesh = SubResource("ArrayMesh_s7fax")
+
+[node name="animation" type="AnimationPlayer" parent="." unique_id=1543355049]
+root_node = NodePath("../hinge")
+libraries/ = SubResource("AnimationLibrary_e7wg2")
+
+[node name="hinge" type="Node3D" parent="." unique_id=1432025698]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.014006189)
+
+[node name="Cube_001" type="MeshInstance3D" parent="hinge" unique_id=723115985]
+transform = Transform3D(0.06, 0, 0, 0, 0.06933978, -0.0013701961, 0, 0.009591374, 0.009905683, 0, 0, -0.0009259507)
+material_override = SubResource("StandardMaterial3D_ldygq")
+mesh = SubResource("ArrayMesh_o7ujf")
+
+[node name="light_switch" type="StaticBody3D" parent="." unique_id=994898878 groups=["interactables"]]
+script = ExtResource("3_h4oh8")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="light_switch" unique_id=258903162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0049184705)
+shape = SubResource("BoxShape3D_e7wg2")
+
+[node name="marker" type="Marker3D" parent="light_switch" unique_id=500303817]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06725288, 0)

@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cdidx8mbqejln"]
+
+[ext_resource type="Texture2D" uid="uid://dyfn2d1gh6d6b" path="res://assets/textures/white-wooden-texture-flooring-background.jpg" id="1_4f8ab"]
+
+[resource]
+albedo_color = Color(0.5257658, 0.5339325, 0.14488488, 1)
+albedo_texture = ExtResource("1_4f8ab")
+metallic = 1.0
+roughness = 0.27

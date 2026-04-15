@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dtbh5jag6fvek"]
+
+[ext_resource type="Texture2D" uid="uid://bv6v63ihlrtmt" path="res://assets/textures/blank-black-wooden-textured-design-background.jpg" id="1_n0h5i"]
+
+[resource]
+albedo_color = Color(0.33809972, 0.3380997, 0.33809966, 1)
+albedo_texture = ExtResource("1_n0h5i")

@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bgtqhguhu5t58"]
+
+[ext_resource type="Texture2D" uid="uid://jybs7pvpfyc4" path="res://assets/textures/wooden-plank-textured-background-material.jpg" id="1_3rryh"]
+
+[resource]
+albedo_texture = ExtResource("1_3rryh")
+roughness = 0.25

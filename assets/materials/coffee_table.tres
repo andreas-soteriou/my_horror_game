@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://drlvafh5o7kvb"]
+
+[ext_resource type="Texture2D" uid="uid://cfpebon4xgn2l" path="res://assets/textures/brown-marble-texture-background-design.jpg" id="1_gqah3"]
+
+[resource]
+albedo_texture = ExtResource("1_gqah3")
+metallic = 1.0
+roughness = 0.59
+uv1_scale = Vector3(2, 2, 1)

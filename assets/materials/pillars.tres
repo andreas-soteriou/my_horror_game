@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://wad0j383o7f"]
+
+[ext_resource type="Texture2D" uid="uid://by7sloehex6eg" path="res://assets/textures/pinkish-red-marble-textured-background.jpg" id="1_qxqid"]
+
+[resource]
+albedo_texture = ExtResource("1_qxqid")
+uv1_scale = Vector3(2, 2, 1)
